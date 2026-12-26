@@ -1,55 +1,55 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Family Jeopardy — Culture Edition</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Family Jeopardy — Culture & Bible Edition</title>
 <style>
-:root{color-scheme:dark;--bg:#080d2b;--panel:#101b45;--line:#293c73;--gold:#ffd75e;--white:#f7f9ff;--muted:#a9b8dd}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#192c70 0,#080d2b 70%);color:var(--white);font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:100vh}button,input,select{font:inherit}button{cursor:pointer;border:1px solid #405997;border-radius:9px;color:var(--white);background:#1c306a;padding:.55rem .85rem;font-weight:750;transition:filter .15s,transform .15s}button:hover:not(:disabled){filter:brightness(1.25)}button:active:not(:disabled){transform:scale(.98)}button:disabled{opacity:.35;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ffe17a;outline-offset:3px}input,select{background:#0a1434;border:1px solid #405997;border-radius:7px;color:#fff;padding:6px 8px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1600px;margin:auto;padding:12px 22px 8px}.brand{font-weight:950;font-size:clamp(23px,3.3vw,47px);font-style:italic;letter-spacing:-.045em;color:var(--gold);line-height:1;text-shadow:0 3px 0 #8d6018}.unit{text-align:center;flex:1}.unit h1{margin:0;font-size:clamp(20px,2.5vw,36px);line-height:1.15}.unit p{margin:5px 0 0;color:var(--muted);font-size:clamp(11px,1.15vw,17px)}.tools{display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:flex-end}.tools button{font-size:13px}.wrap{max-width:1600px;margin:auto;padding:0 22px 14px}.control{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:7px 0 10px;flex-wrap:wrap}.control .group{display:flex;align-items:center;gap:8px}.small{color:var(--muted);font-size:13px}.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;background:#05091d;border:1px solid #344a8a;border-radius:12px;padding:7px;box-shadow:0 12px 36px #0005}.category{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;background:linear-gradient(160deg,#283e91,#17265d);border:1px solid #3c53a0;border-radius:5px;min-height:60px; font-weight:850;letter-spacing:.035em;font-size:clamp(12px,1.45vw,22px);text-transform:uppercase;line-height:1.15}.tile{min-height:clamp(52px,8.6vh,105px);background:linear-gradient(135deg,#1745c1,#102e91);border:1px solid #4167d5;border-radius:5px;color:var(--gold);font-size:clamp(25px,4.5vw,62px);font-weight:900;line-height:1;text-shadow:0 3px 0 #080e3c;box-shadow:inset 0 -4px 0 #091c6c}.tile.used{background:#101a36;box-shadow:none;color:#53617e;opacity:1;font-size:clamp(18px,2.5vw,35px);border-color:#202c4d;text-shadow:none}.scorehead{display:flex;align-items:center;justify-content:space-between;margin:11px 0 6px;gap:8px}.scorehead strong{font-size:14px;letter-spacing:.12em;color:var(--muted)}.teams{display:grid;grid-template-columns:repeat(var(--count,2),minmax(0,1fr));gap:8px}.team{background:linear-gradient(180deg,#16254c,#111b38);border:2px solid var(--team);border-radius:10px;padding:7px;text-align:center;min-width:0}.team.active{box-shadow:0 0 0 2px var(--team),0 0 20px color-mix(in srgb,var(--team),transparent 70%)}.team input{border:0;background:transparent;width:100%;text-align:center;font-weight:850;color:var(--team);font-size:clamp(12px,1.45vw,20px);padding:0}.score{font-weight:900;font-variant-numeric:tabular-nums;font-size:clamp(25px,3.1vw,43px);line-height:1.2}.team-actions{display:flex;justify-content:center;gap:4px;margin-top:3px}.team-actions button{padding:3px 7px;font-size:11px}.foot{display:flex;justify-content:space-between;margin-top:8px;gap:8px;font-size:12px;color:var(--muted)}.primary{background:#ffd75e;color:#15234c;border-color:#ffd75e}.good{background:#196c49;border-color:#349b6a}.bad{background:#8c2c3a;border-color:#b84955}.overlay{position:fixed;inset:0;z-index:5;background:#030719e8;display:flex;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(6px)}[hidden]{display:none!important}.modal{width:min(1120px,100%);max-height:96vh;overflow:auto;border-radius:17px;background:linear-gradient(145deg,#192d70,#101a42);border:1px solid #526bb5;box-shadow:0 24px 80px #0008;padding:clamp(16px,3vw,34px)}.modalbar{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--gold);font-weight:800}.timer{font-size:clamp(25px,4vw,45px);font-variant-numeric:tabular-nums}.timer.urgent{color:#ff878b}.progress{height:7px;background:#080f30;border-radius:20px;overflow:hidden;margin:10px 0}.progress div{height:100%;background:var(--gold);transition:width .2s}.cluetext{font-size:clamp(24px,3.6vw,48px);font-weight:780;text-align:center;line-height:1.22;margin:clamp(20px,5vh,60px) 0}.answer{background:#102246;border:1px solid #5579bb;border-left:5px solid #57dc9a;border-radius:10px;padding:16px;margin:12px 0}.answer b{color:#7bf1af;text-transform:uppercase;letter-spacing:.08em;font-size:13px}.answer p{font-size:clamp(18px,2vw,28px);margin:6px 0}.answer small{color:#c1d0ee;font-size:clamp(13px,1.3vw,18px)}.modalactions{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:12px 0}.pickteams{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin:8px 0}.pickteams button.selected{outline:2px solid var(--gold);background:#3d508c}.finalrow{display:grid;grid-template-columns:1fr 120px 130px;gap:10px;align-items:center;margin:7px 0}.finalrow input{width:100%}.center{text-align:center}.winner{font-size:clamp(28px,5vw,65px);color:var(--gold);font-weight:950}.confetti{font-size:44px;letter-spacing:14px;animation:pop .6s ease-out}@keyframes pop{from{transform:scale(.25);opacity:0}to{transform:scale(1);opacity:1}}@media(max-width:800px){header{padding:10px;flex-wrap:wrap}.unit{order:3;flex-basis:100%}.wrap{padding:0 8px 12px}.teams{grid-template-columns:repeat(min(var(--count),3),minmax(0,1fr))}.category{min-height:54px}.board{gap:3px;padding:4px}.tools button{padding:5px}.foot{flex-wrap:wrap}.control{font-size:12px}.tile{min-height:55px}.finalrow{grid-template-columns:1fr 75px 100px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:root{color-scheme:dark;--bg:#080d2b;--panel:#101b45;--line:#293c73;--gold:#ffd75e;--white:#f7f9ff;--muted:#a9b8dd}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#192c70 0,#080d2b 70%);color:var(--white);font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:100vh}button,input,select{font:inherit}button{cursor:pointer;border:1px solid #405997;border-radius:9px;color:var(--white);background:#1c306a;padding:.55rem .85rem;font-weight:750;transition:filter .15s,transform .15s}button:hover:not(:disabled){filter:brightness(1.25)}button:active:not(:disabled){transform:scale(.98)}button:disabled{opacity:.35;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ffe17a;outline-offset:3px}input,select{background:#0a1434;border:1px solid #405997;border-radius:7px;color:#fff;padding:6px 8px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1600px;margin:auto;padding:12px 22px 8px}.brand{font-weight:950;font-size:clamp(23px,3.3vw,47px);font-style:italic;letter-spacing:-.045em;color:var(--gold);line-height:1;text-shadow:0 3px 0 #8d6018}.unit{text-align:center;flex:1}.unit h1{margin:0;font-size:clamp(20px,2.5vw,36px);line-height:1.15}.unit p{margin:5px 0 0;color:var(--muted);font-size:clamp(11px,1.15vw,17px)}.tools{display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:flex-end}.tools button{font-size:13px}.wrap{max-width:1600px;margin:auto;padding:0 22px 14px}.control{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:7px 0 10px;flex-wrap:wrap}.control .group{display:flex;align-items:center;gap:8px}.small{color:var(--muted);font-size:13px}.board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;background:#05091d;border:1px solid #344a8a;border-radius:12px;padding:7px;box-shadow:0 12px 36px #0005}.category{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 4px;background:linear-gradient(160deg,#283e91,#17265d);border:1px solid #3c53a0;border-radius:5px;min-height:60px; font-weight:850;letter-spacing:.035em;font-size:clamp(12px,1.45vw,22px);text-transform:uppercase;line-height:1.15}.tile{min-height:clamp(52px,8.6vh,105px);background:linear-gradient(135deg,#1745c1,#102e91);border:1px solid #4167d5;border-radius:5px;color:var(--gold);font-size:clamp(25px,4.5vw,62px);font-weight:900;line-height:1;text-shadow:0 3px 0 #080e3c;box-shadow:inset 0 -4px 0 #091c6c}.tile.used{background:#101a36;box-shadow:none;color:#53617e;opacity:1;font-size:clamp(18px,2.5vw,35px);border-color:#202c4d;text-shadow:none}.scorehead{display:flex;align-items:center;justify-content:space-between;margin:11px 0 6px;gap:8px}.scorehead strong{font-size:14px;letter-spacing:.12em;color:var(--muted)}.teams{display:grid;grid-template-columns:repeat(var(--count,2),minmax(0,1fr));gap:8px}.team{background:linear-gradient(180deg,#16254c,#111b38);border:2px solid var(--team);border-radius:10px;padding:7px;text-align:center;min-width:0}.team.active{box-shadow:0 0 0 2px var(--team),0 0 20px color-mix(in srgb,var(--team),transparent 70%)}.team input{border:0;background:transparent;width:100%;text-align:center;font-weight:850;color:var(--team);font-size:clamp(12px,1.45vw,20px);padding:0}.score{font-weight:900;font-variant-numeric:tabular-nums;font-size:clamp(25px,3.1vw,43px);line-height:1.2}.team-actions{display:flex;justify-content:center;gap:4px;margin-top:3px}.team-actions button{padding:3px 7px;font-size:11px}.foot{display:flex;justify-content:space-between;margin-top:8px;gap:8px;font-size:12px;color:var(--muted)}.primary{background:#ffd75e;color:#15234c;border-color:#ffd75e}.good{background:#196c49;border-color:#349b6a}.bad{background:#8c2c3a;border-color:#b84955}.overlay{position:fixed;inset:0;z-index:5;background:#030719e8;display:flex;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(6px)}[hidden]{display:none!important}.modal{width:min(1120px,100%);max-height:96vh;overflow:auto;border-radius:17px;background:linear-gradient(145deg,#192d70,#101a42);border:1px solid #526bb5;box-shadow:0 24px 80px #0008;padding:clamp(16px,3vw,34px)}.modalbar{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--gold);font-weight:800}.timer{font-size:clamp(25px,4vw,45px);font-variant-numeric:tabular-nums}.timer.urgent{color:#ff878b}.progress{height:7px;background:#080f30;border-radius:20px;overflow:hidden;margin:10px 0}.progress div{height:100%;background:var(--gold);transition:width .2s}.cluetext{font-size:clamp(24px,3.6vw,48px);font-weight:780;text-align:center;line-height:1.22;margin:clamp(20px,5vh,60px) 0}.answer{background:#102246;border:1px solid #5579bb;border-left:5px solid #57dc9a;border-radius:10px;padding:16px;margin:12px 0}.answer b{color:#7bf1af;text-transform:uppercase;letter-spacing:.08em;font-size:13px}.answer p{font-size:clamp(18px,2vw,28px);margin:6px 0}.answer small{color:#c1d0ee;font-size:clamp(13px,1.3vw,18px)}.modalactions{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:12px 0}.pickteams{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin:8px 0}.pickteams button.selected{outline:2px solid var(--gold);background:#3d508c}.finalrow{display:grid;grid-template-columns:1fr 120px 130px;gap:10px;align-items:center;margin:7px 0}.finalrow input{width:100%}.center{text-align:center}.winner{font-size:clamp(28px,5vw,65px);color:var(--gold);font-weight:950}.confetti{font-size:44px;letter-spacing:14px;animation:pop .6s ease-out}@keyframes pop{from{transform:scale(.25);opacity:0}to{transform:scale(1);opacity:1}}@media(max-width:800px){header{padding:10px;flex-wrap:wrap}.unit{order:3;flex-basis:100%}.wrap{padding:0 8px 12px}.teams{grid-template-columns:repeat(min(var(--count),3),minmax(0,1fr))}.category{min-height:54px}.board{gap:3px;padding:4px}.tools button{padding:5px}.foot{flex-wrap:wrap}.control{font-size:12px}.tile{min-height:55px}.finalrow{grid-template-columns:1fr 75px 100px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
 .editor-row{display:grid;grid-template-columns:75px minmax(0,1.6fr) minmax(0,1fr);gap:10px;align-items:start;margin:10px 0;padding:10px;border:1px solid #405997;border-radius:8px}.editor-row label{display:flex;flex-direction:column;gap:4px;font-weight:650;font-size:13px;color:var(--muted)}.editor-row textarea{font:inherit;font-size:15px;background:#0a1434;color:#fff;border:1px solid #405997;border-radius:7px;padding:8px;width:100%;min-height:70px;resize:vertical}.editor-row textarea:focus-visible{outline:2px solid var(--gold)}.editor-heading{color:var(--gold);margin:20px 0 8px}.editor-actions{position:sticky;bottom:0;background:#142454;padding:10px;border-radius:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;z-index:1}@media(max-width:650px){.editor-row{grid-template-columns:1fr}.editor-row textarea{min-height:55px}}
-@media(max-width:800px){.board{grid-template-columns:repeat(4,minmax(88px,1fr));overflow-x:auto}.category{font-size:11px}.tile{font-size:26px}}
+@media(max-width:800px){.board{grid-template-columns:repeat(5,minmax(88px,1fr));overflow-x:auto}.category{font-size:11px}.tile{font-size:26px}}
 
 .wireless-panel{border:1px solid #405997;background:#101b45;border-radius:10px;padding:10px;margin:8px 0}.wireless-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.wireless-lobby{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:12px}.wireless-lobby a{color:#b8d5ff;overflow-wrap:anywhere}.wireless-lobby #qr{background:white;color:#13234e;padding:8px;border-radius:5px;min-width:100px;text-align:center}.wireless-lobby #qr img{max-width:150px}.wireless-lobby .lobby-detail{flex:1;min-width:180px}.wireless-clue{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;color:#ffd75e;margin:12px 0;font-weight:850}.wireless-top strong{color:#ffd75e}
 </style><script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script><!-- Jamaican proverbs reference: https://jis.gov.jm/media/Proverbs-letter-size-.pdf --></head><body>
 <header><div class="brand">JEOPARDY!</div><div class="unit"><h1 id="title"></h1><p id="subtitle"></p></div><div class="tools"><label class="small" for="musicChoice">MUSIC</label><select id="musicChoice" aria-label="Choose music"><option value="opening">Intro music</option><option value="final">Final Jeopardy</option><option value="buzzer">Time is up</option><option value="daily">Daily Double</option></select><button id="startGame" class="primary">▶ Play music</button><button id="mainStopAudio">■ Stop music</button><button id="sound">Sound: Off</button><button id="audioSettings">Audio settings</button><button id="editQuestions">Edit questions</button><button id="fullscreen">Full screen</button><button id="reset">Reset</button></div></header>
 <main class="wrap"><div class="control"><div class="group"><span class="small">TEAMS</span><button id="minus" aria-label="Remove team">−</button><strong id="teamCount">2</strong><button id="plus" aria-label="Add team">+</button></div><div class="group"><label class="small" for="seconds">CLUE TIMER</label><select id="seconds"><option selected>7</option><option>15</option><option>20</option><option>30</option><option>45</option><option>60</option></select><span class="small">sec</span></div><div class="group"><span class="small" id="remaining"></span><button id="final" class="primary">Final Jeopardy</button></div></div>
-<section class="wireless-panel"><div class="wireless-top"><strong>📱 WIRELESS BUZZERS</strong><button id="createRoom" class="primary" disabled>Create room</button><button id="endRoom" disabled>End room</button><span class="small" id="wirelessStatus" role="status">Loading wireless controls…</span></div><div id="wirelessLobby" class="wireless-lobby" hidden><div id="qr" aria-label="Scan to join"></div><div class="lobby-detail"><strong>Scan the QR code with one phone per team.</strong><div class="small">Room: <span id="roomCode"></span></div><p><a id="joinLink" target="_blank" rel="noopener"></a> <button id="copyJoin">Copy link</button></p><p id="wirelessMembers" class="small"></p></div></div></section><div id="board" class="board" aria-label="Game board"></div><div class="scorehead"><strong>SCOREBOARD · SELECT A TEAM</strong><span class="small" id="turn"></span></div><div class="teams" id="teams"></div><div class="foot"><span>Think • Connect • Compete · Culture Edition · 20 clues · 2 Daily Doubles · self-contained</span><span>Host controls scoring · Click team names to edit · Scores saved on this device</span></div></main>
+<section class="wireless-panel"><div class="wireless-top"><strong>📱 WIRELESS BUZZERS</strong><button id="createRoom" class="primary" disabled>Create room</button><button id="endRoom" disabled>End room</button><span class="small" id="wirelessStatus" role="status">Loading wireless controls…</span></div><div id="wirelessLobby" class="wireless-lobby" hidden><div id="qr" aria-label="Scan to join"></div><div class="lobby-detail"><strong>Scan the QR code with one phone per team.</strong><div class="small">Room: <span id="roomCode"></span></div><p><a id="joinLink" target="_blank" rel="noopener"></a> <button id="copyJoin">Copy link</button></p><p id="wirelessMembers" class="small"></p></div></div></section><div id="board" class="board" aria-label="Game board"></div><div class="scorehead"><strong>SCOREBOARD · SELECT A TEAM</strong><span class="small" id="turn"></span></div><div class="teams" id="teams"></div><div class="foot"><span>Think • Connect • Compete · Culture & Bible Edition · 25 clues · 2 Daily Doubles · self-contained</span><span>Host controls scoring · Click team names to edit · Scores saved on this device</span></div></main>
 <div class="overlay" id="clueOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="clueText"><div class="modalbar"><span id="clueLabel"></span><span class="timer" id="clock">7</span></div><div class="progress"><div id="bar"></div></div><div id="wagerBlock" class="center" hidden><h2>Daily Double!</h2><p>Only the selected team answers. Enter a wager before viewing the clue.</p><label>Wager: <input id="dailyWager" type="number" min="0" value="100" style="width:110px"></label> <button id="dailyStart" class="primary">Start clue</button></div><div id="clueBody"><div class="cluetext" id="clueText"></div><div class="answer" id="answerPanel" hidden><b>Suggested answer</b><p id="answerText"></p><small id="evidence"></small></div><div class="center" id="respondingTeam" style="font-size:clamp(16px,2vw,24px);font-weight:850;color:var(--gold)" aria-live="polite"></div><div class="center small" id="transferLabel">Choose another team to give them a fresh countdown.</div><div id="answerTeams" class="pickteams"></div><div id="wirelessClue" class="wireless-clue" hidden><span id="wirelessClueStatus" role="status"></span><button id="rearmBuzz">Reopen buzzers</button></div><div class="modalactions"><button id="pause">Pause timer</button><button id="reveal" class="primary">Reveal answer</button><button id="correct" class="good" disabled>Correct +</button><button id="incorrect" class="bad" disabled>Incorrect −</button><button id="pass">No score / close</button></div><div class="center small" id="clueNote" aria-live="polite"></div></div></section></div>
 <div class="overlay" id="finalOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="finalHeading"><div class="modalbar"><span>FINAL JEOPARDY</span><button id="finalClose">Close</button></div><h2 class="center" id="finalHeading"></h2><div id="finalContent"></div></section></div>
 <div class="overlay" id="audioOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="audioHeading"><div class="modalbar"><span id="audioHeading">GAME SHOW AUDIO</span><button id="audioClose">Close</button></div><p>Your four supplied Jeopardy tracks are permanently embedded. They load automatically each time. You can optionally choose temporary replacement files here.</p><div id="audioRows"></div><div class="modalactions"><button id="stopAudio">Stop preview</button><button id="restoreAudio">Restore embedded tracks</button></div><p class="small">Use audio you have permission to use. Final Jeopardy always ends after 30 seconds, regardless of track length.</p></section></div><div class="overlay" id="editorOverlay" hidden><section class="modal" role="dialog" aria-modal="true" aria-labelledby="editorHeading"><div class="modalbar"><span id="editorHeading">TEACHER · QUESTION EDITOR</span><button id="editorClose">Cancel / close</button></div><p>Review and edit each question and answer. Changes saved here are stored on this browser when available. Download an updated index.html to carry your edits to GitHub or another computer. All audio and questions stay embedded.</p><div id="editorRows"></div><div class="editor-actions"><button id="editorSave" class="primary">Save changes</button><button id="editorExport">Save & download index.html</button><button id="editorRestore">Restore original questions</button><span class="small" id="editorStatus" role="status"></span></div></section></div>
 <script id="questionBank" type="application/json">{
-  "title": "Family Jeopardy — Culture Edition",
-  "subtitle": "Marvel • Music & Culture • ’90s & Early 2000s Black Culture • Jamaican Proverbs",
+  "title": "Family Jeopardy — Culture & Bible Edition",
+  "subtitle": "Marvel • Music & Culture • ’90s & Early 2000s Black Culture • Jamaican Proverbs • Bible Knowledge",
   "categories": [
     {
       "name": "Marvel",
       "clues": [
         {
           "points": 100,
-          "question": "What is the real name of Spider-Man in the original comics?",
-          "answer": "Peter Parker",
-          "evidence": "Accept Peter Benjamin Parker."
+          "question": "What is the name of Thor's original hammer?",
+          "answer": "Mjolnir",
+          "evidence": "Accept Mjölnir."
         },
         {
           "points": 200,
-          "question": "What was Sam Wilson's superhero name before becoming Captain America?",
-          "answer": "Falcon",
-          "evidence": "Accept The Falcon."
+          "question": "What is the real name of Star-Lord?",
+          "answer": "Peter Quill",
+          "evidence": "Accept Peter Jason Quill."
         },
         {
           "points": 300,
-          "question": "What was Doctor Strange's profession before becoming a sorcerer?",
-          "answer": "Neurosurgeon",
-          "evidence": "Accept brain surgeon."
+          "question": "What is the real name of the Winter Soldier?",
+          "answer": "Bucky Barnes",
+          "evidence": "Accept James Buchanan Barnes."
         },
         {
           "points": 400,
-          "question": "On which planet did Thor fight Hulk in Thor: Ragnarok?",
-          "answer": "Sakaar",
-          "evidence": "The Grandmaster oversees the contest on Sakaar."
+          "question": "Who is Peter Quill's biological father in Guardians of the Galaxy Vol. 2?",
+          "answer": "Ego",
+          "evidence": "Accept Ego the Living Planet."
         },
         {
           "points": 500,
-          "question": "Which artificial intelligence replaced J.A.R.V.I.S. as Tony Stark's assistant?",
-          "answer": "F.R.I.D.A.Y.",
-          "evidence": "Accept FRIDAY or Friday."
+          "question": "In Avengers: Infinity War, which Infinity Stone was located on Vormir?",
+          "answer": "Soul Stone",
+          "evidence": "Accept the Soul Stone."
         }
       ]
     },
@@ -58,33 +58,33 @@
       "clues": [
         {
           "points": 100,
-          "question": "Which singer released the hit song Fallin' in 2001?",
-          "answer": "Alicia Keys",
-          "evidence": "From Songs in A Minor."
+          "question": "Which Jamaican dancehall artist released Temperature?",
+          "answer": "Sean Paul",
+          "evidence": "From the album The Trinity."
         },
         {
           "points": 200,
-          "question": "Which rapper released the album 2014 Forest Hills Drive?",
-          "answer": "J. Cole",
-          "evidence": "Released in 2014."
+          "question": "Which female rapper released Work It in 2002?",
+          "answer": "Missy Elliott",
+          "evidence": "Accept Missy “Misdemeanor” Elliott."
         },
         {
           "points": 300,
-          "question": "Which hip-hop group featured Q-Tip and Phife Dawg?",
-          "answer": "A Tribe Called Quest",
-          "evidence": "Accept Tribe Called Quest."
+          "question": "Which hip-hop duo released Speakerboxxx/The Love Below in 2003?",
+          "answer": "OutKast",
+          "evidence": "André 3000 and Big Boi."
         },
         {
           "points": 400,
-          "question": "Which artist released the 2007 album Epiphany, featuring Buy U a Drank?",
-          "answer": "T-Pain",
-          "evidence": "Also known as Faheem Rashad Najm."
+          "question": "Which rapper released the 2007 album The Cool?",
+          "answer": "Lupe Fiasco",
+          "evidence": "Also titled Lupe Fiasco's The Cool."
         },
         {
           "points": 500,
-          "question": "Which Nigerian artist released the Grammy-nominated album African Giant in 2019?",
-          "answer": "Burna Boy",
-          "evidence": "The album was nominated for Best World Music Album."
+          "question": "Which R&B singer released the 2016 album A Seat at the Table?",
+          "answer": "Solange",
+          "evidence": "Accept Solange Knowles."
         }
       ]
     },
@@ -93,33 +93,33 @@
       "clues": [
         {
           "points": 100,
-          "question": "Which sitcom followed a teenager from West Philadelphia who moved in with his wealthy relatives?",
-          "answer": "The Fresh Prince of Bel-Air",
-          "evidence": "Accept Fresh Prince of Bel-Air."
+          "question": "Which sitcom featured the character Steve Urkel?",
+          "answer": "Family Matters",
+          "evidence": "Jaleel White played Steve Urkel."
         },
         {
           "points": 200,
-          "question": "Which actor played Smokey in the 1995 movie Friday?",
-          "answer": "Chris Tucker",
-          "evidence": "Accept Christopher Tucker."
+          "question": "Which 2000 film featured Denzel Washington as a high school football coach?",
+          "answer": "Remember the Titans",
+          "evidence": "Denzel Washington portrayed Herman Boone."
         },
         {
           "points": 300,
-          "question": "Which actress played Monica Wright in Love & Basketball?",
-          "answer": "Sanaa Lathan",
-          "evidence": "Accept Sanaa McCoy Lathan."
+          "question": "What 2002 movie starred Bow Wow as a boy who found magical basketball sneakers?",
+          "answer": "Like Mike",
+          "evidence": "Bow Wow played Calvin Cambridge."
         },
         {
           "points": 400,
-          "question": "What does the popular clothing brand FUBU stand for?",
-          "answer": "For Us, By Us",
-          "evidence": "Accept without punctuation."
+          "question": "What 1991 movie marked John Singleton's directorial debut?",
+          "answer": "Boyz n the Hood",
+          "evidence": "Accept reasonable spelling variations."
         },
         {
           "points": 500,
-          "question": "Which 1990s sketch comedy show was created by Keenen Ivory Wayans and featured the Fly Girls?",
-          "answer": "In Living Color",
-          "evidence": "The series premiered in 1990."
+          "question": "What was the name of the fictional college in A Different World?",
+          "answer": "Hillman College",
+          "evidence": "Accept Hillman."
         }
       ]
     },
@@ -128,47 +128,82 @@
       "clues": [
         {
           "points": 100,
-          "question": "Complete the proverb: “Chicken merry, _____ deh near.”",
-          "answer": "Hawk",
-          "evidence": "Enjoy yourself, but stay alert to danger."
+          "question": "Complete the proverb: Every mickle mek a _____.",
+          "answer": "Muckle",
+          "evidence": "Small amounts add up over time. Accept mukkle or equivalent spelling."
         },
         {
           "points": 200,
-          "question": "Complete the proverb: “New broom sweep clean, but old broom _____.”",
-          "answer": "Know corna",
-          "evidence": "Accept know the corners, or equivalent Patwa variations. Experience has value."
+          "question": "Complete the proverb: If yuh waan good, yuh nose affi _____.",
+          "answer": "Run",
+          "evidence": "Good things require effort and sacrifice; accept equivalent Patwa wording."
         },
         {
           "points": 300,
-          "question": "Complete the proverb: “Every day bucket go a well, one day _____.”",
-          "answer": "Di bottom mus drop out",
-          "evidence": "Accept equivalent Patwa wording. Repeated risky behavior eventually has consequences."
+          "question": "Complete the proverb: Donkey seh di world nuh _____.",
+          "answer": "Level",
+          "evidence": "Life is not always fair. Accept spelling variations."
         },
         {
           "points": 400,
-          "question": "Explain the meaning of “A nuh everyting good fi eat, good fi talk.”",
-          "answer": "Not everything you know should be shared.",
-          "evidence": "Accept advice about discretion or knowing when to keep quiet."
+          "question": "Explain the meaning of “Trouble nuh set like rain.”",
+          "answer": "Trouble can come without warning.",
+          "evidence": "Accept the idea that problems can arise unexpectedly."
         },
         {
           "points": 500,
-          "question": "Explain the meaning of “Rockstone a river bottom nuh know sun hot.”",
-          "answer": "People living comfortably may not understand the struggles of others.",
-          "evidence": "Accept answers about people sheltered from hardship not understanding others' difficulties."
+          "question": "Explain the meaning of “Alligator nuh fi call hog long mout.”",
+          "answer": "Don't criticize others for flaws you also possess.",
+          "evidence": "Accept answers about hypocrisy or pointing out faults one shares."
+        }
+      ]
+    },
+    {
+      "name": "Bible Knowledge",
+      "clues": [
+        {
+          "points": 100,
+          "question": "Who defeated Goliath with a sling and a stone?",
+          "answer": "David",
+          "evidence": "1 Samuel 17."
+        },
+        {
+          "points": 200,
+          "question": "Which prophet was swallowed by a great fish?",
+          "answer": "Jonah",
+          "evidence": "Jonah 1:17."
+        },
+        {
+          "points": 300,
+          "question": "Which queen risked her life to save the Jewish people?",
+          "answer": "Esther",
+          "evidence": "Esther 4–8."
+        },
+        {
+          "points": 400,
+          "question": "Which two men were praying and singing hymns in prison when an earthquake opened the doors?",
+          "answer": "Paul and Silas",
+          "evidence": "Acts 16:25–26."
+        },
+        {
+          "points": 500,
+          "question": "Which prophet confronted King David regarding his sin involving Bathsheba and Uriah?",
+          "answer": "Nathan",
+          "evidence": "2 Samuel 12."
         }
       ]
     }
   ],
   "final": {
-    "category": "Popular ’90s & Early 2000s Black Culture",
-    "question": "At the 2002 Academy Awards, who became the first Black woman to win the Oscar for Best Actress?",
-    "answer": "Halle Berry",
-    "evidence": "She won for Monster’s Ball."
+    "category": "Black Culture",
+    "question": "Which 1999 film, directed by Malcolm D. Lee, follows a writer whose book exposes personal secrets surrounding a friend's wedding?",
+    "answer": "The Best Man",
+    "evidence": "Taye Diggs stars as the writer Harper Stewart."
   }
 }</script><script>
 'use strict';
 const originalMarkup='<!doctype html>\n'+document.documentElement.outerHTML;
-const game=JSON.parse(document.getElementById('questionBank').textContent); if(!game||game.categories?.length!==4||game.categories.some(c=>c.clues.length!==5)){document.body.textContent='The embedded question bank is invalid. Replace this HTML file with the original download.';throw new Error('Invalid question file');}
+const game=JSON.parse(document.getElementById('questionBank').textContent); if(!game||game.categories?.length!==5||game.categories.some(c=>c.clues.length!==5)){document.body.textContent='The embedded question bank is invalid. Replace this HTML file with the original download.';throw new Error('Invalid question file');}
 const originalGame=JSON.parse(JSON.stringify(game));
 
 const editorKey='family-jeopardy:question-editor:v2:'+game.title+':'+game.subtitle;
